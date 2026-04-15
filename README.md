@@ -14,7 +14,6 @@ Currently working on my bachelor's thesis about WebSockets and real-time systems
 - Java
 - PHP
 - HTML / CSS
-- Git & GitHub
 
 ### Projects
 - WebSocket Test Suite
