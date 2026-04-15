@@ -17,7 +17,7 @@ Currently working on my bachelor's thesis about WebSockets and real-time systems
 - Git & GitHub
 
 ### Projects
-- [WebSocket Test Suite](https://github.com/Linnisen/...)
+- WebSocket Test Suite
   → Custom-built WebSocket server for measuring latency, throughput and security impact
   
 ### Other stuff
