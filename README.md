@@ -1,13 +1,13 @@
 ## Hi, I'm Linn
 
-Web development student at Karlstad University.  
-I like building practical systems, especially backend-heavy stuff.  
-Currently working on my bachelor's thesis about WebSockets and real-time systems.
+I'm a newly graduated Web Developer from Karlstad University.
+I like building practical systems, especially backend-heavy stuff.
+Currently looking for opportunities as a Web Developer or Software Developer.
 
 ### Right now
-- Writing my bachelor's thesis on WebSocket security & performance
+- Looking for opportunities
 - Working with Node.js, networking and performance testing
-- Working on a system integration project in Java as part of a university course (Team Lion)
+- Building personal projects and expanding my skills
 
 ### Tech I use
 - JavaScript / Node.js
@@ -16,7 +16,7 @@ Currently working on my bachelor's thesis about WebSockets and real-time systems
 - HTML / CSS
 
 ### Projects
-- WebSocket Test Suite
+- **[WebSocket Test Suite](https://github.com/Linnisen/websocket-test-suite)**
   → Custom-built WebSocket server for measuring latency, throughput and security impact
   
 ### Other stuff
